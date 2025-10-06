@@ -99,6 +99,7 @@ export const Sidebar: React.FC<SidebarProps> = () => {
 
       <nav className={styles.navigation}>
         {/* Dashboard - Página de inicio */}
+        
         <div className={styles.section}>
           <div className={styles.sectionTitle}>
             <Link
@@ -112,7 +113,7 @@ export const Sidebar: React.FC<SidebarProps> = () => {
           </div>
         </div>
 
-        <div className={styles.section}>
+        {/* <div className={styles.section}>
           <div className={styles.sectionTitle}>
             <TransaccionesIcon />
             <h3 className={styles.sectionTitle__title}>Transacciones</h3>
@@ -134,13 +135,10 @@ export const Sidebar: React.FC<SidebarProps> = () => {
                 Ventas
               </Link>
             </li>
-            {/** <li><Link to={`${MAIN_ROUTES.TRANSACTIONS}${TRANSACTIONS_ROUTES.CASH}`}>Caja</Link></li>
-            <li><Link to={`${MAIN_ROUTES.TRANSACTIONS}${TRANSACTIONS_ROUTES.MANUAL_JOURNAL_ENTRY}`}>Asientos Manuales</Link></li>
-            <li><Link to={`${MAIN_ROUTES.TRANSACTIONS}${TRANSACTIONS_ROUTES.PAYROLL}`}>Planillas</Link></li>*/}
           </ul>
-        </div>
+        </div> */}
 
-        <div className={styles.section}>
+        {/* <div className={styles.section}>
           <div className={styles.sectionTitle}>
             <InventarioIcon />
             <h3 className={styles.sectionTitle__title}>Inventario</h3>
@@ -162,17 +160,10 @@ export const Sidebar: React.FC<SidebarProps> = () => {
                 Kardex
               </Link>
             </li>
-            {/**<li>
-              <Link
-                to={`${MAIN_ROUTES.INVENTORY}${INVENTORY_ROUTES.INVENTORY_ADJUSTMENT}`}
-              >
-                Ajustes
-              </Link>
-            </li>*/}
           </ul>
-        </div>
+        </div> */}
 
-        <div className={styles.section}>
+        {/* <div className={styles.section}>
           <div className={styles.sectionTitle}>
             <EstadosFinancierosIcon />
             <h3 className={styles.sectionTitle__title}>Estados Financieros</h3>
@@ -194,40 +185,10 @@ export const Sidebar: React.FC<SidebarProps> = () => {
                 Estado consolidado de costo de venta
               </Link>
             </li>
-            {/*<li>
-              <Link
-                to={`${MAIN_ROUTES.FINANCIAL_STATEMENTS}${FINANCIAL_STATEMENTS_ROUTES.BALANCE_SHEET}`}
-              >
-                Balance General
-              </Link>
-            </li>
-            <li>
-              <Link
-                to={`${MAIN_ROUTES.FINANCIAL_STATEMENTS}${FINANCIAL_STATEMENTS_ROUTES.INCOME_STATEMENT}`}
-              >
-                Estado de Resultados
-              </Link>
-            </li>
-            <li>
-              <Link
-                to={`${MAIN_ROUTES.FINANCIAL_STATEMENTS}${FINANCIAL_STATEMENTS_ROUTES.CASH_FLOW_STATEMENT}`}
-              >
-                Flujo de efectivo
-              </Link>
-            </li>
-            <li>
-              <Link
-                to={`${MAIN_ROUTES.FINANCIAL_STATEMENTS}${FINANCIAL_STATEMENTS_ROUTES.STATEMENT_OF_CHANGES_IN_EQUITY}`}
-              >
-                Estado de patrimonio
-              </Link>
-            </li>*/}
           </ul>
+        </div> */}
 
-
-        </div>
-
-        <div className={styles.section}>
+        {/* <div className={styles.section}>
           <div className={styles.sectionTitle}>
             <MantenedoresIcon />
             <h3 className={styles.sectionTitle__title}>Mantenedores</h3>
@@ -274,7 +235,7 @@ export const Sidebar: React.FC<SidebarProps> = () => {
               </Link>
             </li>
           </ul>
-        </div>
+        </div> */}
 
         <div className={styles.section}>
           <div className={styles.sectionTitle}>
