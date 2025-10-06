@@ -273,7 +273,6 @@ export const Sidebar: React.FC<SidebarProps> = () => {
             */}
           </ul>
         </div>
-        {/*
         <div className={styles.section}>
           <div className={styles.sectionTitle}>
             <CerrarSesionIcon />
@@ -286,7 +285,6 @@ export const Sidebar: React.FC<SidebarProps> = () => {
             </Link>
           </div>
         </div>
-        */}
 
         {/*<div className={styles.section}>
           <div className={styles.sectionTitle}>
