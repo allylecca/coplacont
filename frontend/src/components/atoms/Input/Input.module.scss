@@ -1,0 +1,198 @@
+@use '@/styles' as *;
+
+/**
+ * Componente Input - Estilos base y variantes
+ */
+.input {
+  flex:1;
+  width: 100%;
+  border: 1px solid $neutral-3;
+  border-radius: $border-radius-xl;
+  background-color: #0038690D; // Color específico solicitado
+  color: $text-color;
+  font-family: $font-family-primary;
+  font-size: $font-size-md;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-normal;
+  padding: $spacing-md $spacing-lg;
+  transition: all 0.2s ease;
+  outline: none;
+
+  &::placeholder {
+    color: $text-color;
+    opacity: 0.7;
+  }
+
+  &:focus {
+    border-color: $primary-blue;
+    box-shadow: $box-shadow-focus;
+  }
+
+  &:hover:not(:disabled) {
+    border-color: $primary-blue;
+  }
+
+  // -----------------------------------------------------------------------------
+  // VARIANTES DE TAMAÑO
+  // -----------------------------------------------------------------------------
+
+  &--xs {
+    padding: $spacing-xs $spacing-sm;
+    font-size: $font-size-xs !important;
+  }
+
+  &--small {
+    padding: $spacing-xs $spacing-sm;
+    font-size: $font-size-sm;
+  }
+
+  &--medium {
+    padding: $spacing-xs $spacing-sm;
+    font-size: $font-size-md;
+  }
+
+  &--large {
+    padding: $spacing-lg $spacing-xl;
+    font-size: $font-size-lg;
+  }
+
+  // -----------------------------------------------------------------------------
+  // ESTADOS
+  // -----------------------------------------------------------------------------
+
+  &--error {
+    border-color: $danger-color;
+    box-shadow: $box-shadow-error;
+
+    &:focus {
+      border-color: $danger-color;
+      box-shadow: $box-shadow-error;
+    }
+  }
+
+  &--disabled {
+    background-color: $neutral-4;
+    color: $neutral-2;
+    cursor: not-allowed;
+    opacity: 0.6;
+
+    &::placeholder {
+      color: $neutral-2;
+    }
+  }
+
+  // Modificador para input con adornment
+  &--with-adornment {
+    padding-right: 48px; // Espacio para el endAdornment
+    // Hacer el input transparente cuando está en contenedor
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    
+    &:focus {
+      border: none;
+      box-shadow: none;
+    }
+    
+    &:hover {
+      border: none;
+    }
+  }
+}
+
+// -----------------------------------------------------------------------------
+// CONTENEDOR PARA INPUT CON ENDADORNMENT
+// -----------------------------------------------------------------------------
+
+.inputContainer {
+  position: relative;
+  display: flex;
+  width: 100%;
+  // Aplicar todos los estilos visuales del input al contenedor
+  border: 1px solid $neutral-3;
+  border-radius: $border-radius-xl;
+  background-color: #0038690D;
+  transition: all 0.2s ease;
+  
+  &:hover {
+    border-color: $primary-blue;
+  }
+  
+  &:focus-within {
+    border-color: $primary-blue;
+    box-shadow: $box-shadow-focus;
+  }
+  
+  // Estados para el contenedor
+  &.inputContainer--error {
+    border-color: $danger-color;
+    box-shadow: $box-shadow-error;
+    
+    &:focus-within {
+      border-color: $danger-color;
+      box-shadow: $box-shadow-error;
+    }
+  }
+  
+  &.inputContainer--disabled {
+    background-color: $neutral-4;
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+.endAdornment {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+
+}
+
+/* -----------------------------------------------------------------------------
+   VARIANTE VISUAL: CreateSaleForm
+   Estilos alternativos para cuando el input se use dentro del formulario de ventas
+   ----------------------------------------------------------------------------- */
+.input {
+  &--createSale {
+    background-color: transparent;
+    border:  0.5px solid  #00000040;
+    border-radius: $border-radius-lg;
+    //padding: $spacing-sm $spacing-md;
+    // Removido font-size para permitir que las variantes de tamaño funcionen
+
+    &::placeholder {
+      opacity: 0.6;
+    }
+
+    &:focus {
+      border-color: $primary-blue;
+      box-shadow: none; // Mantener un look más limpio en esta variante
+    }
+
+    &:hover:not(:disabled) {
+      border-color: $primary-blue;
+    }
+  }
+}
+
+.inputContainer {
+  &.inputContainer--createSale {
+    border: 1px solid $neutral-3;
+    border-radius: $border-radius-md;
+    background-color: transparent;
+
+    &:hover {
+      border-color: $primary-blue;
+    }
+
+    &:focus-within {
+      border-color: $primary-blue;
+      box-shadow: none; // Mantener consistencia con el input --createSale
+    }
+  }
+}
